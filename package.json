@@ -25,37 +25,37 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
-    "koffi": "^3.4.1",
+    "koffi": "^3.5.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "smol-toml": "^1.9.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.2",
+    "@playwright/test": "1.66.0",
     "@testing-library/dom": "10.4.2",
     "@testing-library/react": "16.3.3",
-    "@types/node": "^26.6.11",
-    "@types/react": "^19.3.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
     "@vitest/coverage-v8": "5.1.2",
     "ed-mcp": "0.12.0",
-    "electron": "^45.6.1",
+    "electron": "^45.7.0",
     "electron-builder": "^26.18.0",
     "electron-vite": "^6.0.0",
-    "jsdom": "31.0.1",
-    "prettier": "^3.10.2",
-    "tsx": "^4.23.15",
+    "jsdom": "31.3.0",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2",
-    "vite": "^8.4.2",
+    "vite": "^8.4.4",
     "vitest": "^5.1.0"
   },
   "allowScripts": {
     "esbuild@0.28.2": true,
     "electron-winstaller@5.4.0": true,
-    "electron@45.5.0": true,
-    "koffi@3.4.0": true
+    "electron@45.7.0": true,
+    "koffi@3.5.0": true
   },
   "overrides": {
     "minimatch@>=7 <11.0.1": "^11.0.1"
