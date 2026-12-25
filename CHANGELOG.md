@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.3](https://github.com/pilotso11/ed-chat/compare/v0.9.2...v0.9.3) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** ship hono 4.13.28 (GHSA-fchq-xxfc-3c5m); update tar and semver ([#121](https://github.com/pilotso11/ed-chat/issues/121)) ([e3351c1](https://github.com/pilotso11/ed-chat/commit/e3351c1ece99165a470204bc538f51c78a9890a2))
+
 ## [0.9.2](https://github.com/pilotso11/ed-chat/compare/v0.9.1...v0.9.2) (2026-11-24)
 
 
